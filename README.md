@@ -32,7 +32,7 @@ End-to-end AI systems — from model training to deployed APIs.
  
 ### A Few Numbers
 - 📄 &nbsp; 2x published in **IEEE Xplore** and AIP Conference Proceedings
-- 🧩 &nbsp; **450+ DSA problems** solved on LeetCode
+- 🧩 &nbsp; **550+ DSA problems** solved on LeetCode
 - 🏆 &nbsp; **2nd place**, Codezilla Hackathon (50+ teams)
 - 🎓 &nbsp; CGPA **8.87 / 10.0**
 ---
